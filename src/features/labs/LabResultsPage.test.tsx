@@ -123,7 +123,7 @@ describe("lab results page", () => {
     vi.spyOn(window, "confirm").mockReturnValue(true);
     renderWithProviders(<DashboardAndLabs />);
 
-    const resultRow = screen.getByRole("row", { name: /Free T4 Oct 18, 2026/ });
+    const resultRow = screen.getByRole("row", { name: /Free T4\s*Oct 18, 2026/ });
     await user.click(within(resultRow).getByRole("button", { name: "Delete Free T4 from 2026-10-18" }));
 
     expect(window.confirm).toHaveBeenCalledOnce();
