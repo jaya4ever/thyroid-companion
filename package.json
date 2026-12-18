@@ -2,6 +2,7 @@
   "name": "thyroid-companion-hormone",
   "private": true,
   "version": "0.0.0",
+  "license": "LicenseRef-ThyroidCompanion-NC",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -56,6 +57,9 @@
     "typescript": "^7.0.2",
     "vite": "^6.4.5",
     "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "tar": "8.1.9"
   },
   "productName": "Thyroid Companion",
   "description": "Fictional-data health tracking portfolio demo for web and macOS",

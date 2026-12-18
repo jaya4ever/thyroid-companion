@@ -158,9 +158,10 @@ export function createDemoSymptomCheckIns(today = new Date()): SymptomCheckIn[] 
   return [2, 1, 0].map((daysAgo, index) => {
     const date = new Date(today);
     date.setDate(date.getDate() - daysAgo);
+    const hour = daysAgo === 0 ? 0 : 9;
     const entry: SymptomCheckIn = {
       id: `demo-symptom-${toIsoDate(date)}`,
-      occurredAt: createLocalDateTime(new Date(date.getFullYear(), date.getMonth(), date.getDate(), 9, 0)),
+      occurredAt: createLocalDateTime(new Date(date.getFullYear(), date.getMonth(), date.getDate(), hour, 0)),
       energy: [3, 4, 3][index] as 1 | 2 | 3 | 4 | 5,
       fatigue: [3, 2, 3][index] as 1 | 2 | 3 | 4 | 5,
       sleepQuality: [3, 4, 3][index] as 1 | 2 | 3 | 4 | 5,
